@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>問い合わせ対応支援（社内）</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="app-header__left">
+        <div class="app-title">問い合わせ対応支援（社内）</div>
+        <div class="app-subtitle">
+          AIは下書きのみ（ダミー）。承認なし送信不可。外部送信なし。
+        </div>
+      </div>
+      <div class="app-header__right">
+        <label class="field">
+          <span class="field__label">操作者</span>
+          <input id="actorName" class="input" type="text" placeholder="例）山田 太郎" />
+        </label>
+        <label class="field">
+          <span class="field__label">役割</span>
+          <select id="actorRole" class="select">
+            <option value="support">担当者</option>
+            <option value="approver">承認者</option>
+          </select>
+        </label>
+      </div>
+    </header>
+
+    <nav class="app-nav">
+      <a class="nav-link" href="#/search">検索</a>
+      <a class="nav-link" href="#/history">履歴</a>
+      <a class="nav-link" href="#/templates">テンプレート管理</a>
+      <button id="resetDataBtn" class="btn btn--ghost" type="button">データ初期化</button>
+    </nav>
+
+    <main class="app-main">
+      <div id="toastRoot" class="toast-root"></div>
+      <div id="appRoot"></div>
+    </main>
+
+    <footer class="app-footer">
+      <div class="muted">
+        確認事項：検索対象範囲/曖昧検索基準/承認者定義/個人情報マスキングルール/テンプレ共有範囲 等は仕様確定後に調整。
+      </div>
+    </footer>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
+
+
